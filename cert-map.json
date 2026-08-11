@@ -1,0 +1,59 @@
+{
+  "domains": {
+    "sberbank.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "sberbank.com": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "tinkoff.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "tbank.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "alfabank.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "vtb.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "gosuslugi.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "cbr.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "bankofrussia.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "mos.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ],
+    "nalog.gov.ru": [
+      "russian_trusted_sub_ca.cer",
+      "russian_trusted_sub_ca_2024.cer",
+      "russian_trusted_sub_ca_gost_2025.cer"
+    ]
+  }
+}
